@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    font-family: "Inter", "sans-serif";
+    font-style: normal;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    max-width: 64rem;
+    padding: 3rem;
+    /* background-color: gray; */
+}
+
+.login-container {
+    display: flex;
+    align-items: center;
+}
+
+
+h3 {
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+ul {
+    list-style-type: none;
+    font-size: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.steps-section {
+    padding: 1rem 0rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.steps {
+    display: flex;
+    align-items: center;
+}
+
+#wtsp-icon {
+    margin: 0 5px;
+}
+
+#menu-icon,
+#settings-icon {
+    background-color: rgb(215, 215, 215);
+    margin: 0 5px;
+    margin-right: 9px;
+    border-radius: 35%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#settings-icon {
+    padding: 3px;
+}
+
+.path {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid rgb(0, 0, 0);
+    position: relative;
+}
+
+.num {
+    position: absolute;
+    font-size: 0.75rem;
+    padding: 2px 6px;
+    background-color: white;
+    z-index: 20;
+    border: 1px solid black;
+    border-radius: 50%;
+    top: -2px;
+    left: -10px;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.num2 {
+    top: 35px;
+}
+
+.num3 {
+    top: 70px;
+}
+
+.num4 {
+    top: 101px;
+}
+
+.qr-section {
+    position: relative;
+}
+
+#wtsp-on-qr {
+    position: absolute;
+    inset: 0;
+    top: 38%;
+    left: 40%;
+    background-color: white;
+    border-radius: 35%;
+}
+
+#ph-login {
+    text-align: end;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-top: 1rem;
+    color: rgb(23, 107, 23);
+}
+
+a {
+    text-decoration: none;
+}

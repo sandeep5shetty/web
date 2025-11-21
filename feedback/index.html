@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Feedback</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="feedback-card">
+        <h1 class="main-heading">How Was Your Experience Today?</h1>
+        <p class="subtitle">Your feedback helps us serve you better!</p>
+
+        <div class="emoji-rating-section">
+          <div class="emoji-option" data-rating="bad">
+            <div class="emoji">😡</div>
+            <div class="label">Bad</div>
+          </div>
+
+          <div class="emoji-option" data-rating="needs-improvement">
+            <div class="emoji">😕</div>
+            <div class="label">Needs Improvement</div>
+          </div>
+
+          <div class="emoji-option" data-rating="okay">
+            <div class="emoji">😐</div>
+            <div class="label">Okay</div>
+          </div>
+
+          <div class="emoji-option" data-rating="good">
+            <div class="emoji">🙂</div>
+            <div class="label">Good</div>
+          </div>
+
+          <div class="emoji-option" data-rating="amazing">
+            <div class="emoji">😍</div>
+            <div class="label">Amazing</div>
+          </div>
+        </div>
+
+        <div class="additional-feedback">
+          <label for="feedbackText" class="feedback-label"
+            >Tell us more (optional)</label
+          >
+          <textarea
+            id="feedbackText"
+            class="feedback-textbox"
+            placeholder="Share any additional thoughts or suggestions..."
+            rows="4"
+          ></textarea>
+        </div>
+        <button class="submit-btn">Submit Feedback</button>
+      </div>
+    </div>
+
+    <script>
+      document.querySelectorAll(".emoji-option").forEach((option) => {
+        option.addEventListener("click", function () {
+          const allEmojis = document.querySelectorAll(".emoji-option");
+          allEmojis.forEach((opt) => opt.classList.remove("selected"));
+          this.classList.add("selected");
+        });
+      });
+
+      document
+        .querySelector(".submit-btn")
+        .addEventListener("click", function () {
+          alert("Thank you for your feedback");
+        });
+    </script>
+  </body>
+</html>

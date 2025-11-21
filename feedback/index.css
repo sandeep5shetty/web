@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Geist", "sans-serif";
+    font-style: normal;
+    background: #1a1a1a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.container {
+    max-width: 48rem;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.feedback-card {
+    background: white;
+    border-radius: 20px;
+    padding: 3rem;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.main-heading {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #2d3748;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.subtitle {
+    font-size: 1.125rem;
+    color: #718096;
+    margin-bottom: 3rem;
+    line-height: 1.5;
+}
+
+.emoji-rating-section {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.emoji-option {
+    flex: 1;
+    min-width: 120px;
+    padding: 1.5rem 1rem;
+    border-radius: 15px;
+    background: #f7fafc;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.emoji-option:hover {
+    transform: translateY(-5px);
+    background: #edf2f7;
+    border-color: #e2e8f0;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.emoji {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    transition: transform 0.3s ease;
+    display: block;
+}
+
+.label {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #4a5568;
+    transition: all 0.3s ease;
+}
+
+.selected-emoji {
+    font-size: 4rem;
+    display: block;
+    margin-bottom: 1rem;
+    animation: bounce 0.6s ease;
+}
+
+.additional-feedback {
+    margin: 2rem 0;
+    text-align: left;
+}
+
+.feedback-label {
+    display: block;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #4a5568;
+    margin-bottom: 0.5rem;
+}
+
+.feedback-textbox {
+    width: 100%;
+    padding: 1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    color: #2d3748;
+    background-color: #f7fafc;
+    resize: vertical;
+    min-height: 100px;
+    transition: all 0.3s ease;
+}
+
+.feedback-textbox:focus {
+    outline: none;
+    border-color: #667eea;
+    background: white;
+}
+
+.feedback-textbox::placeholder {
+    color: #a0aec0;
+}
+
+
+.submit-btn {
+    background-color: rgb(0, 21, 156);
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 15px;
+    cursor: pointer;
+    margin: 2rem auto 0;
+    min-width: 200px;
+    letter-spacing: 1px;
+}
+
+.submit-btn:hover {
+    background-color: rgb(80, 88, 141);
+    transition: background-color 0.3s ease-in-out;
+}
+
+.emoji-option.selected {
+    border: 3px solid #667eea;
+    transform: translateY(-5px);
+}
